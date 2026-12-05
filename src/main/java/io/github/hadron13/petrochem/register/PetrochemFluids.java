@@ -87,7 +87,7 @@ public class PetrochemFluids {
     public static final FluidEntry<BaseFlowingFluid.Flowing> STEAM = gas("Steam", false);
     public static final FluidEntry<BaseFlowingFluid.Flowing> CHLORINE = gas("Chlorine", false);
     public static final FluidEntry<BaseFlowingFluid.Flowing> HYDROGEN_SULFIDE = gas("Hydrogen Sulfide", "hydrogen_sulfide", true);
-    public static final FluidEntry<BaseFlowingFluid.Flowing> VOLATILE_GAS = gas("Volatile Gas", "volatile_gas", true);
+    public static final FluidEntry<BaseFlowingFluid.Flowing> REFINERY_GAS = gas("Refinery Gas", "volatile_gas", true);
     public static final FluidEntry<BaseFlowingFluid.Flowing> BUTANE = gas("Butane", true);
     public static final FluidEntry<BaseFlowingFluid.Flowing> PROPANE = gas("Propane", true);
     public static final FluidEntry<BaseFlowingFluid.Flowing> LPG = gas("Lpg", "lpg", false, PetrochemTags.FluidTags.LPG.tag);
@@ -117,7 +117,7 @@ public class PetrochemFluids {
             OIL_RESIDUE = oillike("oil_residue", "Oil Residue", 0x311111, false),
             HEAVY_OIL_RESIDUE = oillike("heavy_oil_residue", "Heavy Oil Residue", 0x111111, false),
             FUEL_OIL =  oillike("fuel_oil", "Fuel Oil", 0x525252, false),
-            ALKYLATE =  oillike("fuel_oil", "Fuel Oil", 0xb1a7c3, true),
+            ALKYLATE =  oillike("alkylate", "Fuel Oil", 0xb1a7c3, true),
             LUBRICANT = oillike("lubricant", "Lubricant", 0xffc107, false)
     ;
 
