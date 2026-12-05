@@ -1,7 +1,7 @@
 base/gas_transparent nitrogen 54afffff
 base/gas_transparent oxygen 8fbde5ff
 base/gas_transparent air ffffff99
-base/gas_transparent hydrogen e8f4ffaa
+base/gas_transparent hydrogen e8f4ff88
 base/gas_transparent hydrogen_sulfide dbcfb8ff
 base/gas_transparent butane c0dbadff
 base/gas_transparent propane f9a9ddff
