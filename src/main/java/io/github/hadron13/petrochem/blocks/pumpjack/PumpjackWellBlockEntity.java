@@ -42,7 +42,6 @@ public class PumpjackWellBlockEntity extends SmartBlockEntity implements IHaveGo
     public AABB renderBoundingBox;
     public PumpjackRecipe currentRecipe;
 
-
     public static Set<Pair<ResourceKey<Level>,BlockPos>> loadedWells = new HashSet<>();
     public boolean isPipingValid = false;
     public float efficiency = 1f;
@@ -63,7 +62,7 @@ public class PumpjackWellBlockEntity extends SmartBlockEntity implements IHaveGo
     @Override
     public void setLevel(Level pLevel) {
         if(!hasLevel() && !pLevel.isClientSide){
-            loadedWells.add(Pair.of(level.dimension(), getBlockPos()));
+            loadedWells.add(Pair.of(pLevel.dimension(), getBlockPos()));
         }
         super.setLevel(pLevel);
     }
