@@ -49,6 +49,7 @@ public class PetrochemDatagen {
         generator.addProvider(event.includeServer(), new PetrochemPumpjackRecipeGen(output, lookupProvider));
         generator.addProvider(event.includeServer(), new PetrochemElectrolyzingRecipeGen(output, lookupProvider));
         generator.addProvider(event.includeServer(), new PetrochemMixingRecipeGen(output, lookupProvider));
+        generator.addProvider(event.includeServer(), new PetrochemCrushingRecipeGen(output, lookupProvider));
         generator.addProvider(event.includeServer(), new PetrochemDistillingRecipeGen(output, lookupProvider));
         generator.addProvider(event.includeServer(), new PetrochemSpoutingRecipeGen(output, lookupProvider));
         generator.addProvider(event.includeServer(), new PetrochemPressingRecipeGen(output, lookupProvider));

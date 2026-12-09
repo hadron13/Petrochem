@@ -1,4 +1,5 @@
-// 1.21.1	2026-11-12T22:06:10.338658988	Registrate Provider for petrochem [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+// 1.21.1	2026-12-04T23:40:29.001134794	Registrate Provider for petrochem [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider]
+7f6ab9f39d5d6187a5f96a9b5c106d043447da69 assets/petrochem/blockstates/alkylate.json
 998bcd26022966bc3d97fe2502eac2b9a9bb1c29 assets/petrochem/blockstates/asphalt.json
 35a94a2526caa65e33963faa228d4d9689a3fee8 assets/petrochem/blockstates/basin_shroud.json
 850e2a21ec92b0cd645bf1479e4db56abc58a863 assets/petrochem/blockstates/butane.json
@@ -56,8 +57,9 @@ bd8a5f386a8775d9a2f78e5f175876b2f8098453 assets/petrochem/blockstates/straight_s
 eacba25088da7f3023d0f06f4f66a1da451da370 assets/petrochem/blockstates/turbine.json
 5fb985075e0b1b77d883094e92729f4a9ffe7105 assets/petrochem/blockstates/untreated_gasoline.json
 da00d7f51b325b06b7e8b523fc6433e69c118df7 assets/petrochem/blockstates/volatile_gas.json
-27c4b01badc462b3ab6ae99c2f0bd768c6c3d08d assets/petrochem/lang/en_ud.json
-78acfc848b9ce65b89b05b5d0312853a049b112e assets/petrochem/lang/en_us.json
+70ebdbb5e47076eb1fb139bf707bfc14f0bbf665 assets/petrochem/lang/en_ud.json
+b23189593417a8274682492593ac80e303963ef3 assets/petrochem/lang/en_us.json
+626b9ae9914e0265f9102064d297c073549f489b assets/petrochem/models/block/alkylate.json
 0ea1936a87a157e8b826ed3db00971bbbb563326 assets/petrochem/models/block/butane.json
 be42263101c780283f41b7e91216d3951e52c5fd assets/petrochem/models/block/chlorine.json
 f88df60cac6df81c02c1d9c7feef8f7c9b5e0501 assets/petrochem/models/block/desalted_oil.json
@@ -126,6 +128,7 @@ ca9523376bb995574e28f41f956c5786c714c469 assets/petrochem/models/block/steel_flu
 bb99fb03e6b62ed4d4b6960d11701ca75bf33146 assets/petrochem/models/block/untreated_gasoline.json
 22004a89cd482f7cb0d5f98002896724da7e94a1 assets/petrochem/models/block/volatile_gas.json
 79b676e55a916adbaf1797f5529e74a88018eeb2 assets/petrochem/models/item/air_bucket.json
+a36f37902bbeb9e589da6c14673e523490e33ede assets/petrochem/models/item/alkylate_bucket.json
 f7e3a7d8d0e5ab5c616925dafe379b1a4b8540c1 assets/petrochem/models/item/asphalt.json
 fba1c9271cb6d80e8e29df8331cee461fc86c865 assets/petrochem/models/item/basin_shroud.json
 c5384f0650f4e664d39829dead7eb3b0e6e28cea assets/petrochem/models/item/blaze_candy.json

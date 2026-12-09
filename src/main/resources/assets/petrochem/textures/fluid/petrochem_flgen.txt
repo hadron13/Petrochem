@@ -6,6 +6,7 @@ base/gas_transparent hydrogen_sulfide dbcfb8ff
 base/gas_transparent butane c0dbadff
 base/gas_transparent propane f9a9ddff
 base/gas_transparent ethylene ddddddff
+base/gas_transparent syngas aaaaaaff
 base/gas_opaque steam a7c3e2ff
 base/gas_opaque chlorine c3c89aff
 base/gas_opaque lpg bdc4aaee

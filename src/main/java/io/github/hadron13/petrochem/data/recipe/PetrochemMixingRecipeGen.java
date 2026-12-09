@@ -48,12 +48,6 @@ public class PetrochemMixingRecipeGen extends MixingRecipeGen {
             .output(PetrochemItems.STEEL_INGOT)
             .requiresHeat(HeatCondition.HEATED)
     ),
-
-    STEAM = create("steam", b -> b
-            .require(Fluids.WATER, 100)
-            .requiresHeat(HeatCondition.HEATED)
-            .output(PetrochemFluids.STEAM.get(), 1000)
-    ),
     CAUSTIC_PAPER = create("naoh_paper", b -> b
             .require(AllItems.PULP)
             .require(AllItems.PULP)

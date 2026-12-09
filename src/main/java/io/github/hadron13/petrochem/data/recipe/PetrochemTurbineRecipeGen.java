@@ -15,11 +15,15 @@ public class PetrochemTurbineRecipeGen extends StandardProcessingRecipeGen<Engin
 
     GeneratedRecipe STANDARD_LPG = create("lpg", b -> b
             .require(PetrochemFluids.LPG.get(), 1)
-            .duration(10)
+            .duration(5)
     );
     GeneratedRecipe STANDARD_STEAM = create("steam", b -> b
             .require(PetrochemFluids.STEAM.get(), 500)
             .duration(1)
+    );
+    GeneratedRecipe STANDARD_HYDROGEN = create("hydrogen", b -> b
+            .require(PetrochemFluids.STEAM.get(), 100)
+            .duration(5)
     );
 
 
