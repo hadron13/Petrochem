@@ -61,7 +61,7 @@ public class PumpjackWellBlockEntity extends SmartBlockEntity implements IHaveGo
 
     @Override
     public void setLevel(Level pLevel) {
-        if(!hasLevel() && !pLevel.isClientSide){
+        if(pLevel != null && !hasLevel() && !pLevel.isClientSide){
             loadedWells.add(Pair.of(pLevel.dimension(), getBlockPos()));
         }
         super.setLevel(pLevel);
@@ -70,14 +70,14 @@ public class PumpjackWellBlockEntity extends SmartBlockEntity implements IHaveGo
     @Override
     public void remove() {
         super.remove();
-        if(!level.isClientSide)
+        if(level != null && !level.isClientSide)
             loadedWells.remove(Pair.of(level.dimension(), getBlockPos()));
     }
 
     @Override
     public void onChunkUnloaded() {
         super.onChunkUnloaded();
-        if(!level.isClientSide)
+        if(level != null && !level.isClientSide)
             loadedWells.remove(Pair.of(level.dimension(), getBlockPos()));
     }
 
