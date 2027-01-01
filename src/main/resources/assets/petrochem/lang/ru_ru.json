@@ -236,5 +236,16 @@
   "block.petrochem.basin_shroud.tooltip.condition1": "Если размещён между чашей и её рабочим блоком",
   "block.petrochem.basin_shroud.tooltip.summary": "Герметизирует чашу и её рабочий блок, позволяя работать с газами без потерь",
   "petrochem.hint.basin_unsealed": "Похоже, из чаши утекает газ",
-  "petrochem.hint.basin_unsealed.title": "Утечка из чаши"
+  "petrochem.hint.basin_unsealed.title": "Утечка из чаши",
+  "block.petrochem.steam_output": "Выход пара",
+  "item.petrochem.carbon_dust": "Углеродная пыль",
+  "fluid.petrochem.alkylate": "Мазут",
+  "block.petrochem.alkylate": "Алкилат",
+  "block.petrochem.steam_output.tooltip.behaviour1": "Выходит паровая жидкость, потребляющая мощность 1 двигателя",
+  "item.petrochem.alkylate_bucket": "Алкилатное ведро",
+  "petrochem.gui.steam_output.output": "Ставка выхода:",
+  "block.petrochem.steam_output.tooltip": "Убийца команды",
+  "block.petrochem.basin_shroud.tooltip.behaviour1": "Запечатывает бассейн и его рабочий блок, чтобы обеспечить без потерь газообработку",
+  "block.petrochem.steam_output.tooltip.condition1": "При размещении на рабочем котле",
+  "block.petrochem.steam_output.tooltip.summary": "Герметизирует чашу и её рабочий блок, позволяя работать с газами без потерь"
 }
